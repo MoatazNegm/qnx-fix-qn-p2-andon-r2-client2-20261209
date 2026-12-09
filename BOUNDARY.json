@@ -1,0 +1,29 @@
+{
+  "bug": "QN-P2-ANDON-r2",
+  "source": "github.com/MoatazNegm/qnlean branch qnlean @ 9cc1a07 (= nats-trial-20261208 @7156377 for the boundary files)",
+  "boundary": [
+    "features/andon/server/index.js",
+    "features/andon/server/msAndon.js"
+  ],
+  "stubs": [
+    "features/downtime/server/msDowntime.js",
+    "features/site-time/server/msTime.js",
+    "features/storage/server/index.js",
+    "server/auth.js",
+    "server/db.js",
+    "server/msContext.js",
+    "server/msFeatures.js",
+    "server/platform/audit.js",
+    "server/platform/guards.js",
+    "server/platform/msUtil.js",
+    "server/platform/shifts.js",
+    "server/platform/validation.js",
+    "server/priority.js",
+    "server/scope.js",
+    "tests/harness.js"
+  ],
+  "tests": [
+    "tests/andon-r2.test.js"
+  ],
+  "external_packages": []
+}

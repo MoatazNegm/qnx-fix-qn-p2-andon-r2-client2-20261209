@@ -1,0 +1,7 @@
+{
+  "name": "qnx-slice-qn-p2-andon-r2",
+  "private": true,
+  "scripts": {
+    "test": "node --test tests/*.test.js"
+  }
+}
